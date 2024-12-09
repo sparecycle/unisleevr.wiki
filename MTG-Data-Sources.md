@@ -8,3 +8,5 @@ https://scryfall.com/blog/category/api
 
 
 https://mtgjson.com/ - also has a paid graphql (patreon) api
+
+https://docs.magicthegathering.io/
