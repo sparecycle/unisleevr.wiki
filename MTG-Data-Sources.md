@@ -5,3 +5,6 @@ Scryfall API Docs
 https://scryfall.com/docs/api
 
 https://scryfall.com/blog/category/api
+
+
+https://mtgjson.com/ - also has a paid graphql (patreon) api
